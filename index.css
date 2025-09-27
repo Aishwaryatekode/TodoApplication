@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-cont{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.list-cont{
+    list-style: none;
+
+
+
+}
+
+.label-cont{
+    width: 70%;
+    padding: 15px;
+    background-color:rgb(63, 120, 169) ;
+    box-shadow: 10px 10px  25px 0px rgba(0, 0, 0, 0.75);
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dlt-btn{
+    background-color: transparent;
+    border: none;
+}
+.dlt-btn:focus{
+    outline: none;
+}
